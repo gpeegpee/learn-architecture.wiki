@@ -7,3 +7,6 @@
 * https://swiftymind.tistory.com/87
 * https://javacan.tistory.com/entry/manage-complexity-by-ddd
 * https://brunch.co.kr/@cg4jins/7
+* https://medium.com/@dddstudy1/ddd-3%EA%B8%B0-%EA%B0%9C%EB%B0%9C%EC%9E%90-%EC%A7%81%EA%B5%B0%EC%84%B8%EC%85%98-cbf29feb3fe8
+* https://www.nurinamu.com/dev/2019/09/24/domain-driven-design/
+* https://vandbt.tistory.com/category/DDD%20%26%20PoEAA
